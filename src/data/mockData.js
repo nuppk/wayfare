@@ -1,0 +1,111 @@
+export const destinations = [
+  {
+    id: 'kyoto',
+    title: 'Kyoto, Japan',
+    tagline: 'Temples, maple lanes, and slow mornings',
+    image: 'https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=1200&auto=format&fit=crop',
+    code: 'KYO',
+    days: 6,
+    tag: 'Culture',
+  },
+  {
+    id: 'lisbon',
+    title: 'Lisbon, Portugal',
+    tagline: 'Tiled streets, tram bells, ocean light',
+    image: 'https://images.unsplash.com/photo-1585208798174-6cedd86e019a?q=80&w=1200&auto=format&fit=crop',
+    code: 'LIS',
+    days: 5,
+    tag: 'Coastal',
+  },
+  {
+    id: 'dolomites',
+    title: 'The Dolomites, Italy',
+    tagline: 'Ridgelines, alpine huts, thin bright air',
+    image: 'https://images.unsplash.com/photo-1551524559-8af4e6624178?q=80&w=1200&auto=format&fit=crop',
+    code: 'DOL',
+    days: 4,
+    tag: 'Mountains',
+  },
+  {
+    id: 'oaxaca',
+    title: 'Oaxaca, Mexico',
+    tagline: 'Markets, mezcal, and mural-lined alleys',
+    image: 'https://images.unsplash.com/photo-1518659526054-190340b32735?q=80&w=1200&auto=format&fit=crop',
+    code: 'OAX',
+    days: 5,
+    tag: 'Food',
+  },
+  {
+    id: 'reykjavik',
+    title: 'Reykjavík, Iceland',
+    tagline: 'Glacial roads and green midnight skies',
+    image: 'https://images.unsplash.com/photo-1504829857797-ddff29c27927?q=80&w=1200&auto=format&fit=crop',
+    code: 'REY',
+    days: 7,
+    tag: 'Nature',
+  },
+  {
+    id: 'marrakesh',
+    title: 'Marrakesh, Morocco',
+    tagline: 'Souks, saffron air, rooftop sunsets',
+    image: 'https://images.unsplash.com/photo-1489749798305-4fea3ae63d43?q=80&w=1200&auto=format&fit=crop',
+    code: 'RAK',
+    days: 5,
+    tag: 'Culture',
+  },
+]
+
+export const seedItinerary = {
+  day1: {
+    label: 'Day 1',
+    date: 'Thu, Oct 8',
+    events: [
+      {
+        id: 'e1',
+        time: '08:30',
+        title: 'Arrive & check in',
+        location: 'Higashiyama Ryokan',
+        note: 'Ask for the room facing the garden — email confirmation #KYO-4471.',
+      },
+      {
+        id: 'e2',
+        time: '11:00',
+        title: 'Kiyomizu-dera walk',
+        location: 'Kiyomizu-dera Temple',
+        note: 'Go before 9am next time to skip the tour groups.',
+      },
+      {
+        id: 'e3',
+        time: '19:00',
+        title: 'Dinner: Pontocho Alley',
+        location: 'Pontocho, Nakagyo Ward',
+        note: 'Reservation under "Mori", 2 seats, riverside table requested.',
+      },
+    ],
+  },
+  day2: {
+    label: 'Day 2',
+    date: 'Fri, Oct 9',
+    events: [
+      {
+        id: 'e4',
+        time: '07:00',
+        title: 'Fushimi Inari before crowds',
+        location: 'Fushimi Inari Taisha',
+        note: 'Bring water — the full loop to the summit is ~2.5 hrs.',
+      },
+      {
+        id: 'e5',
+        time: '14:00',
+        title: 'Arashiyama bamboo grove',
+        location: 'Arashiyama',
+        note: '',
+      },
+    ],
+  },
+  day3: {
+    label: 'Day 3',
+    date: 'Sat, Oct 10',
+    events: [],
+  },
+}
